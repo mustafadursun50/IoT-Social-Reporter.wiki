@@ -10,6 +10,6 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 * [Konzept und MVP](https://github.com/HHZ-IoT/Social-Reporter/wiki/4.-Konzept-und-MVP)
 * [IoT-Konzept](https://github.com/HHZ-IoT/Social-Reporter/wiki/5.-IoT-Konzept)
 * [Architektur](https://github.com/HHZ-IoT/Social-Reporter/wiki/6.-Architektur)
-* [Implementierung](https://github.com/HHZ-IoT/Social-Reporter/wiki/7.-Implementierung-MVP)
+* [Implementierung MVP](https://github.com/HHZ-IoT/Social-Reporter/wiki/7.-Implementierung-MVP)
 * [Ausblick](https://github.com/HHZ-IoT/Social-Reporter/wiki/8.-Ausblick)
 * [Präsentation und Erklärvideo](https://github.com/HHZ-IoT/Social-Reporter/wiki/9.-Praesentation-und-Erklaervideo)

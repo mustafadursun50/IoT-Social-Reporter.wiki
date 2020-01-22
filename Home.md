@@ -1,5 +1,6 @@
 ## **IoT-Social-Reporter Wiki!**
-Willkommen auf dem Wiki des Projekts **SocialReporter**! 
+Das Social Reporter Projekt wird im Rahmen des Wahlfachs "Internet of Things" der Masterstudiengänge der Hochschule Reutlingen durchgeführt. Im Januar 2020 wurde an einem zweitägigen Hackathon, am Herman Hollerith Zentrum, in Böblingen, die smarte Generierung von Content für die Social-Media-Posts bereitgestellt.   
+
 
 ## Strukturverzeichnis des Projekts
 Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:

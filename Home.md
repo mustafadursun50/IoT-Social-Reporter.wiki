@@ -3,9 +3,10 @@ Willkommen auf dem Wiki des Projekts **SocialReporter**!
 
 ## Strukturverzeichnis des Projekts
 Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
+
 [Ausgangssituation und Projektziel](https://github.com/HHZ-IoT/Social-Reporter/wiki/0.-Ausgangssituation-und-Projektziel)
 
-* [Teammitglieder & Verantworklichkeiten](https://github.com/HHZ-IoT/Social-Reporter/wiki/1.-Teammetglieder-und-Verantwortlichkeiten)
+ [Teammitglieder & Verantworklichkeiten](https://github.com/HHZ-IoT/Social-Reporter/wiki/1.-Teammetglieder-und-Verantwortlichkeiten)
 * [Projektvorgehen](https://github.com/HHZ-IoT/Social-Reporter/wiki/2.-Projektvorgehen)
 * [Service Design](https://github.com/HHZ-IoT/Social-Reporter/wiki/3.-Service-Design)
 * [Konzept und MVP](https://github.com/HHZ-IoT/Social-Reporter/wiki/4.-Konzept-und-MVP)

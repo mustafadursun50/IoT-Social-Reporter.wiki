@@ -1,0 +1,9 @@
+Mit den folgenden zwei Ideen könnte der Social Reporter weiterentwickelt werden. 
+
+**1. Umsetzung des Gesamtkonzepts mit einer Textgenerierung**
+Zunächst könnte die bestehende MVP Umsetzung zur der vollständigen Gesamtidee erweitert werden. Der Vorteil des Social Reporters ist es, dass dieser mit einem Mikrofon arbeitet. Dieses Werkzeug könnte man nun für eine automatische Textgenerierung verwenden, indem eine Art „Speech-to-Text“ Implementierung umgesetzt wird. Hierbei kann neben das Bild auch der gesprochene Text per E-Mail an den Dozenten gesendet werden. Ein automatisches Posten wäre nicht empfehlenswert, da ein Social Media Kanal stets durchdacht gepflegt und durch das Spammen von Bildern vermeidet werden sollte. 
+
+
+
+**2. Tonaufnahme kombinieren mit Bildaufnahme**
+Aktuell ist die Intelligenz der Content Generierung abhängig vom Input des Mikrofons, die in Form von Tonaufnahmen kommen. Die Wahrscheinlichkeit von Erfassung eines interessanten Bildinhalts kann erhöht werden, indem zusätzlich Bildaufnahmen analysiert werden. Dort könnte zum Beispiel eine Person- oder Face-Detection zum Einsatz kommen.  

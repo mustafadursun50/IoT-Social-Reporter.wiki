@@ -27,4 +27,4 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 
 * [Ausblick](https://github.com/HHZ-IoT/Social-Reporter/wiki/09.-Ausblick)
 
-* [Präsentation und Erklärvideo](https://github.com/HHZ-IoT/Social-Reporter/wiki/10.-Praesentation-und-Erklärvideo)
+* [Präsentation und Erklärvideo](https://github.com/HHZ-IoT/Social-Reporter/wiki/10.-Präsentation-und-Erklärvideo)

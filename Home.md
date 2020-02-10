@@ -11,7 +11,7 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 
 * [Ausgangssituation und Projektziel](https://github.com/HHZ-IoT/Social-Reporter/wiki/01.-Ausgangssituation-und-Projektziel)
 
-* [Teammitglieder & Verantworklichkeiten](https://github.com/HHZ-IoT/Social-Reporter/wiki/02.-Teammetglieder-und-Verantwortlichkeiten)
+* [Projektteilnehmer & Verantworklichkeiten](https://github.com/HHZ-IoT/Social-Reporter/wiki/02.-Projektteilnehmer-und-Verantwortlichkeiten)
 
 * [Projektvorgehen](https://github.com/HHZ-IoT/Social-Reporter/wiki/03.-Projektvorgehen)
 

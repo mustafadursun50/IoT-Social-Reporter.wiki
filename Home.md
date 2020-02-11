@@ -1,4 +1,4 @@
-## **IoT-Social-Reporter Wiki!**
+# **IoT-Social-Reporter Wiki!**
 
 ![Home](https://user-images.githubusercontent.com/59566450/74103114-ad469000-4b49-11ea-9a8b-89fa54b2360d.PNG)
 
